@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+
+  --color-brand: #2871f9;
+  --color-brand-dark: #1d5ad6;
+  --color-brand-soft: #e9f0fe;
+  --color-ink: #0b1220;
+  --color-muted: #5b6b82;
+  --color-line: #e3e8f0;
+  --color-canvas: #f9fafb;
+  --color-wash: #f1f5f9;
+
+  --color-danger: #c81e2c;
+  --color-danger-soft: #fdf2f2;
+  --color-warn: #a35200;
+  --color-warn-soft: #fff7e8;
+  --color-good: #117a3d;
+  --color-good-soft: #effaf3;
+
+  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.05), 0 1px 1px rgb(15 23 42 / 0.03);
+}
+
+@layer base {
+  html { color-scheme: light; }
+  body { @apply bg-canvas text-ink antialiased; font-feature-settings: "cv05", "ss03"; }
+  button, [role="button"], summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  dialog { margin: auto; }
+  dialog::backdrop { background: rgb(11 18 32 / 0.45); }
+  dialog[open] { animation: rise 160ms ease-out; }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}
+
+/* Ficha de EPI: no papel fica só o documento. */
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { background: #fff; }
+  .no-print { display: none !important; }
+  .sheet { border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+}
