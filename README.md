@@ -1,15 +1,17 @@
 <div align="center">
 
-<a href="docs/demo.mp4"><picture>
+<p>
+<a href="https://cdn.jsdelivr.net/gh/okisantt/epi-sentinel@main/docs/demo.mp4"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="docs/bloqueio.webp">
 <img src="docs/demo.webp" width="100%" alt="Demonstração do EPI Sentinel: login, painel, entrega bloqueada por CA vencido, entrega registrada e trilha de auditoria conferida">
 </picture></a>
+</p>
 
 # EPI Sentinel
 
 **Controle de EPIs com estoque, validade do CA, entregas, inspeções<br>e uma trilha de auditoria que acusa qualquer alteração.**
 
-[Vídeo (24 s)](docs/demo.mp4) &nbsp;|&nbsp; [Telas](#telas) &nbsp;|&nbsp; [Como rodar](#como-rodar) &nbsp;|&nbsp; [Segurança](#segurança) &nbsp;|&nbsp; [Limites](#limites) &nbsp;|&nbsp; [In English](#in-english)
+[Vídeo (24 s)](https://cdn.jsdelivr.net/gh/okisantt/epi-sentinel@main/docs/demo.mp4) &nbsp;|&nbsp; [Telas](#telas) &nbsp;|&nbsp; [Como rodar](#como-rodar) &nbsp;|&nbsp; [Segurança](#segurança) &nbsp;|&nbsp; [Limites](#limites) &nbsp;|&nbsp; [In English](#in-english)
 
 ![Next.js 16](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs) ![React 19](https://img.shields.io/badge/React_19-20232a?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003b57?logo=sqlite&logoColor=white) [![CI](https://github.com/okisantt/epi-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/okisantt/epi-sentinel/actions/workflows/ci.yml)
 
