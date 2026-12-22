@@ -34,16 +34,16 @@ Em muita empresa o controle de EPI ainda é uma planilha ou uma ficha de papel. 
 
 <table>
 <tr>
-<td width="50%"><img src="docs/painel.webp" alt="Painel com indicadores, alertas e entregas por mês"><br><sub><b>Painel.</b> O que vence, o que falta e quanto custou por centro de custo.</sub></td>
-<td width="50%"><img src="docs/bloqueio.webp" alt="Formulário de entrega recusando um protetor facial com CA vencido"><br><sub><b>Entrega bloqueada.</b> A regra vale no servidor, não só na tela.</sub></td>
+<td width="50%" valign="top"><img src="docs/painel.webp" alt="Painel com indicadores, alertas e entregas por mês"><br><sub><b>Painel.</b> O que vence, o que falta e quanto custou por centro de custo.</sub></td>
+<td width="50%" valign="top"><img src="docs/bloqueio.webp" alt="Formulário de entrega recusando um protetor facial com CA vencido"><br><sub><b>Entrega bloqueada.</b> A regra vale no servidor, não só na tela.</sub></td>
 </tr>
 <tr>
-<td><img src="docs/auditoria.webp" alt="Trilha de auditoria com o aviso de trilha íntegra"><br><sub><b>Auditoria.</b> Cada linha carrega o selo da anterior.</sub></td>
-<td><img src="docs/ficha.webp" alt="Ficha de controle de EPI de um colaborador, pronta para impressão"><br><sub><b>Ficha NR-6.</b> Uma por pessoa, com CA, datas e devoluções.</sub></td>
+<td valign="top"><img src="docs/auditoria.webp" alt="Trilha de auditoria com o aviso de trilha íntegra"><br><sub><b>Auditoria.</b> Cada linha carrega o selo da anterior.</sub></td>
+<td valign="top"><img src="docs/ficha.webp" alt="Ficha de controle de EPI de um colaborador, pronta para impressão"><br><sub><b>Ficha NR-6.</b> Uma por pessoa, com CA, datas e devoluções.</sub></td>
 </tr>
 <tr>
-<td><img src="docs/epis.webp" alt="Lista de EPIs com CA, validade, estoque e custo"><br><sub><b>EPIs.</b> Filtros por validade do CA e por estoque.</sub></td>
-<td><img src="docs/inspecoes.webp" alt="Inspeções com itens conformes e não conformes"><br><sub><b>Inspeções.</b> A pendência só fecha com a correção descrita.</sub></td>
+<td valign="top"><img src="docs/epis.webp" alt="Lista de EPIs com CA, validade, estoque e custo"><br><sub><b>EPIs.</b> Filtros por validade do CA e por estoque.</sub></td>
+<td valign="top"><img src="docs/inspecoes.webp" alt="Inspeções com itens conformes e não conformes"><br><sub><b>Inspeções.</b> A pendência só fecha com a correção descrita.</sub></td>
 </tr>
 </table>
 
